@@ -1,0 +1,11 @@
+name: Reclutamiento de Agentes
+
+on: push
+
+jobs:
+  reporte-reclutamiento:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: El agente se presenta
+        run: echo "Lex Luthor, lider de la legión del mal!!"
