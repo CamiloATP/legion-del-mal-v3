@@ -38,7 +38,7 @@ jobs:
         run: |
           echo "De: ${{inputs.villano}}"
           echo ""
-          echo 'Fecha: $(date -u +"%d/%m/%Y - %H:%M UTC")'
+          echo "Fecha: $(date -u +"%d/%m/%Y - %H:%M UTC")"
           echo ""
           echo '--Mensaje--'
           cowsay -f eyes '${{ inputs.mensaje }}'
