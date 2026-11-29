@@ -1,6 +1,8 @@
 name: Reclutamiento de Agentes
 
-on: push
+on: 
+  # push
+  workflow_dispatch
 
 jobs:
   reporte-reclutamiento:
