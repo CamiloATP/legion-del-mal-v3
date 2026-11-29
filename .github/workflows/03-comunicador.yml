@@ -29,8 +29,8 @@ on:
         required: true
         type: choice
         options:
-          - eye
-          - goat
+          - eyes
+          - goat2
           - dragon
           - ghostbusters
           - fox
