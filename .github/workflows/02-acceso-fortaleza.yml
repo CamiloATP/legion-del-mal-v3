@@ -1,10 +1,15 @@
 name: Acceso a la fortaleza Prohibida
 
-on: push
+on:
+  workflow_dispatch
 
 jobs:
   acceso-base:
     runs-on: ubuntu-latest
+    # enviroment: production # 👈 Para seleccioanr el ambiente
+    env:
+      MY_APP_ID: 'ID-12345'
+      # OTHER_ID: ${{ vars.APP_ID }} # 👈 Para llamar variables definidas en el repo - secrets.my_secret
 
     steps:
       - name: El agente llega a la fortaleza
@@ -15,3 +20,20 @@ jobs:
           ls -la
           echo " "
           echo "❌..."
+      - name: get variables
+        run: |
+          echo "Mi ID: $MY_APP_ID or ${{ env.MY_APP_ID }}"
+
+      - name: "Brainiac desbloquea la bóveda" # 👈 Para dar accesso a los archivos
+        uses: actions/checkout@v5
+      - name: 'Buscar de nuevos archivos:'
+        run: |
+          echo "Buscar los archivos de la legión"
+          ls -la
+          echo "✅..."
+          echo "Planes: "
+          ls -la planes/
+          echo "Villanos: "
+          ls -la villanos/
+          echo "Inteliencia: "
+          ls -la inteligencia/
