@@ -9,3 +9,9 @@ Estos son los planes para destruir el mundo:
 4. Manipular el clima global para causar desastres naturales a gran escala, como huracanes, terremotos y tsunamis.
 5. Controlar los recursos esenciales como el agua y los alimentos, creando escasez y caos en la población mundial.
 6. Difundir propaganda y desinformación para sembrar el miedo y la desconfianza entre las naciones, debilitando la cooperación internacional.
+
+## Plan de escape
+
+1. Si el plan de destrucción del mundo falla o se presenta una emergencia, se debe ejecutar un plan de escape que incluya la evacuación inmediata a una base secreta y segura.
+2. Activar sistemas de comunicación de emergencia para coordinar la retirada y asegurar la seguridad de todos los miembros del equipo.
+3. Utilizar rutas de escape previamente planificadas y asegurarse de que todos los miembros del equipo estén informados y preparados para la retirada.

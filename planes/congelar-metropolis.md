@@ -10,3 +10,10 @@ El objetivo es congelar la ciudad de Metrópolis para detener el tiempo y preser
 4. **Monitoreo del proceso**: Supervisa el estado de la ciudad durante el proceso de congelación para asegurarte de que todo funcione correctamente y no haya fallos en el sistema.
 5. **Mantenimiento del estado congelado**: Una vez que la ciudad esté congelada, realiza inspecciones periódicas para garantizar que el estado de congelación se mantenga y que no haya daños en la infraestructura.
 6. **Descongelación controlada**: Cuando sea necesario descongelar la ciudad, sigue un protocolo seguro para restaurar el flujo normal de tiempo y actividad, asegurándote de que todos los sistemas vuelvan a funcionar correctamente.
+
+## Plan de escape
+
+En caso de que el plan de congelación falle o se presente una emergencia, se debe ejecutar el siguiente plan de escape:
+1. **Evacuación inmediata**: Dirige a los ciudadanos hacia zonas seguras y designadas para la evacuación.
+2. **Activación de sistemas de emergencia**: Utiliza los sistemas de alarma y comunicación
+3. **Coordinación con autoridades locales**: Trabaja en conjunto con la policía, bomberos y servicios de emergencia para garantizar una respuesta rápida y efectiva.
